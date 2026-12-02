@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS: El Manicomio de las Almas Perdidas [+18]",
+  "description": "Un juego de terror psicológico extremo con jumpscares, sistema de cordura, linterna, puzles y eventos de IA paranormal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
